@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File Upload Server</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>File Upload Server</h1>
+      <div class="header-actions">
+        <span id="username"></span>
+        <button id="logoutBtn" class="btn-secondary">Logout</button>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <div class="breadcrumb" id="breadcrumb"></div>
+      <button id="newFolderBtn" class="btn-secondary">New Folder</button>
+    </div>
+
+    <div class="upload-zone" id="uploadZone">
+      <div class="upload-icon">📁</div>
+      <p>Drop files here or click to browse</p>
+      <input type="file" id="fileInput" multiple hidden>
+    </div>
+
+    <div id="uploadQueue" class="upload-queue"></div>
+
+    <div class="file-list">
+      <div class="file-list-header">
+        <button class="sort-btn" data-sort="name">Name</button>
+        <button class="sort-btn" data-sort="size">Size</button>
+        <button class="sort-btn" data-sort="modified">Modified</button>
+      </div>
+      <div id="fileList"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
